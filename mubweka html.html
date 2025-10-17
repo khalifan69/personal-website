@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO and Search Engine Information -->
+    <title>Laban Mubweka Wanupi - Personal Profile</title>
+    <meta name="description" content="Personal profile of Laban Mubweka Wanupi, a student of Mathematics, Economics, and IT at Maseno University.">
+    <meta name="author" content="Laban Mubweka Wanupi">
+    
+    <!-- Google Fonts for a professional look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data for Search Engines (Advanced SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Laban Mubweka Wanupi",
+      "birthDate": "2003-03-15",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Namusasi Village, Bungoma County"
+      },
+      "email": "mubwekalaban1@gmail.com",
+      "telephone": "+254799824145",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Maseno University"
+      },
+      "knowsAbout": ["Mathematics", "Economics", "Information Technology", "HTML", "Programming", "Coding"]
+    }
+    </script>
+
+    <style>
+        /* --- General Styling --- */
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #f4f4f4;
+            --text-color: #333;
+            --heading-color: #222;
+            --card-bg: #ffffff;
+            --border-color: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header Section --- */
+        header {
+            background: var(--card-bg);
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Lato', sans-serif;
+            color: var(--heading-color);
+            margin: 0;
+            font-size: 2.8rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #666;
+            margin: 0.5rem 0 0;
+        }
+
+        /* --- Main Content & Cards --- */
+        main {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .card h2 {
+            font-family: 'Lato', sans-serif;
+            color: var(--primary-color);
+            margin-top: 0;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        /* --- Contact List --- */
+        .contact-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contact-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-list strong {
+            min-width: 80px;
+        }
+
+        .contact-list a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-list a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Timeline --- */
+        .timeline {
+            list-style: none;
+            padding-left: 20px;
+            position: relative;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10px;
+            bottom: 10px;
+            width: 2px;
+            background: var(--border-color);
+        }
+        .timeline li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+        .timeline li::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            border: 3px solid var(--card-bg);
+        }
+
+        /* --- Skills --- */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background-color: #e7f3ff;
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Laban Mubweka Wanupi</h1>
+            <p>Mathematician, Economist & Aspiring Web Developer</p>
+        </header>
+
+        <main>
+            <!-- Left Column -->
+            <section class="card">
+                <h2>Contact Information</h2>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> <a href="mailto:mubwekalaban1@gmail.com">mubwekalaban1@gmail.com</a></li>
+                    <li><strong>Phone:</strong> <a href="tel:+254799824145">+254 799 824 145</a></li>
+                    <li><strong>From:</strong> Bungoma County, Kenya</li>
+                    <li><strong>Born:</strong> March 15, 2003</li>
+                </ul>
+            </section>
+
+            <!-- Right Column -->
+            <section class="card">
+                <h2>About Me</h2>
+                <p>
+                    Hello! I am Laban Mubweka Wanupi, a dedicated student born in Namusasi Village, Bungoma County. I am currently pursuing a degree in Mathematics, Economics, and Information Technology at Maseno University. My academic journey has equipped me with strong analytical and problem-solving skills. I am passionate about the intersection of data, economics, and technology, and I love to spend my time coding and programming, building things with advanced HTML and exploring the world of web development.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Education</h2>
+                <ol class="timeline">
+                    <li>
+                        <strong>Maseno University</strong> (2022 - Present)
+                        <p>Bachelor of Science in Mathematics and Economics with IT</p>
+                    </li>
+                    <li>
+                        <strong>Secondary Education</strong> (2018 - 2021)
+                    </li>
+                    <li>
+                        <strong>Primary Education</strong> (2010 - 2017)
+                    </li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>Skills & Hobbies</h2>
+                <p>My main hobbies revolve around technology. I enjoy:</p>
+                <ul>
+                    <li>Coding and Programming</li>
+                    <li>Creating advanced and responsive HTML pages</li>
+                    <li>Solving complex mathematical problems</li>
+                    <li>Exploring economic models</li>
+                </ul>
+                <h3>Technical Skills</h3>
+                <div class="skills-container">
+                    <span class="skill">HTML5</span>
+                    <span class="skill">CSS3</span>
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">Python</span>
+                    <span class="skill">R</span>
+                    <span class="skill">SQL</span>
+                    <span class="skill">Data Analysis</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Laban Mubweka Wanupi. All Rights Reserved.</p>
+            <p>Crafted with passion and a lot of <code>&lt;/&gt;</code></p>
+        </footer>
+    </div>
+
+</body>
+</html>
